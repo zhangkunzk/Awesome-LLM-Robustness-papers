@@ -846,6 +846,10 @@ Markdown format:
     - Alexis Chevalier, Alexander Wettig, Anirudh Ajith, and Danqi Chen. *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing 2023*
 
 ### Attack and Defense
+ - Adversarial Math Word Problem Generation.
+    [pdf](https://aclanthology.org/2024.findings-emnlp.292.pdf)
+    - Roy Xie, Chengxuan Huang, Junlin Wang, and Bhuwan Dhingra. *Findings of EMNLP 2024*
+
  - TrojLLM: A Black-box Trojan Prompt Attack on Large Language Models.
     [pdf](https://arxiv.org/pdf/2306.06815)
     - Jiaqi Xue, Mengxin Zheng, Ting Hua, Yilin Shen, Yepeng Liu, Ladislau Boloni, and Qian Lou. *Thirty-seventh Conference on Neural Information Processing Systems 2023*
